@@ -1,0 +1,14 @@
+src/treg/catalog/fx.yaml
+  h_87a6a156cb4eb3 110
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "03176447fb6b4409d40879de946d4b47028ef686",
+  "prompts": {},
+  "humans": {
+    "h_87a6a156cb4eb3": {
+      "author": "Tobias Pucci Romero <tobiaspucci@gmail.com>"
+    }
+  }
+}
